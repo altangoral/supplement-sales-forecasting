@@ -1,0 +1,217 @@
+veri,h,seri,seviye,karsilastirma,n,dm_t,p,p_holm,sonuc
+amazon,1,Amino asit / BCAA,2-Grup,MLP (YSA) – Holt (ETS),104,1.9702316953225851,0.05149631980020224,0.6179558376024268,fark anlamlı değil
+amazon,1,B vitaminleri,2-Grup,MLP (YSA) – Holt (ETS),104,-0.2592026596022453,0.7959962149474127,1.0,fark anlamlı değil
+amazon,1,Bitkisel,2-Grup,MLP (YSA) – Holt (ETS),104,1.823446093056343,0.0711359612500003,0.7824955737500032,fark anlamlı değil
+amazon,1,C vitamini,2-Grup,MLP (YSA) – Holt (ETS),104,5.091581671852075,1.6089461899142564e-06,2.8961031418456615e-05,ikinci model daha iyi
+amazon,1,D vitamini,2-Grup,MLP (YSA) – Holt (ETS),104,0.497925813281816,0.6195977926970768,1.0,fark anlamlı değil
+amazon,1,Diğer takviye,2-Grup,MLP (YSA) – Holt (ETS),104,2.2178544595851677,0.02876107744976236,0.402655084296673,fark anlamlı değil
+amazon,1,Kilo yönetimi,2-Grup,MLP (YSA) – Holt (ETS),104,-1.1463137849221452,0.25432145836010445,1.0,fark anlamlı değil
+amazon,1,Kolajen,2-Grup,MLP (YSA) – Holt (ETS),104,2.9196815879848903,0.0043044141602723955,0.06887062656435833,fark anlamlı değil
+amazon,1,Kreatin,2-Grup,MLP (YSA) – Holt (ETS),104,1.569978145931819,0.11948724064851415,1.0,fark anlamlı değil
+amazon,1,Melatonin / uyku,2-Grup,MLP (YSA) – Holt (ETS),104,2.1855027518128662,0.031117681612482406,0.4045298609622713,fark anlamlı değil
+amazon,1,Mineraller,2-Grup,MLP (YSA) – Holt (ETS),104,0.5089271096831678,0.6118917973968746,1.0,fark anlamlı değil
+amazon,1,Multivitamin,2-Grup,MLP (YSA) – Holt (ETS),104,0.3663542137086936,0.7148522336244402,1.0,fark anlamlı değil
+amazon,1,Omega-3 / balık yağı,2-Grup,MLP (YSA) – Holt (ETS),104,1.052698964789134,0.2949423320380367,1.0,fark anlamlı değil
+amazon,1,Pre-workout / enerji,2-Grup,MLP (YSA) – Holt (ETS),104,2.873532195409713,0.004930694946490777,0.07396042419736165,fark anlamlı değil
+amazon,1,Probiyotik,2-Grup,MLP (YSA) – Holt (ETS),104,3.543906971852769,0.0005942859074794635,0.010102860427150879,ikinci model daha iyi
+amazon,1,Protein,2-Grup,MLP (YSA) – Holt (ETS),104,0.3851225297409923,0.7009407760855624,1.0,fark anlamlı değil
+amazon,1,Toplam (gruplardan),1-Toplam,MLP (YSA) – Holt (ETS),104,1.8166301713615476,0.07218201664495424,0.7824955737500032,fark anlamlı değil
+amazon,1,Toplam takviye,1-Toplam,MLP (YSA) – Holt (ETS),104,1.5803888729068714,0.11708397534647892,1.0,fark anlamlı değil
+amazon,1,Amino asit / BCAA,2-Grup,LSTM – Holt (ETS),104,3.4869259896222653,0.0007196544578354129,0.010794816867531195,ikinci model daha iyi
+amazon,1,B vitaminleri,2-Grup,LSTM – Holt (ETS),104,1.0152630830899867,0.3123593900164851,0.9370781700494553,fark anlamlı değil
+amazon,1,Bitkisel,2-Grup,LSTM – Holt (ETS),104,2.7389554940181946,0.007264395750867627,0.07990835325954389,fark anlamlı değil
+amazon,1,C vitamini,2-Grup,LSTM – Holt (ETS),104,5.412930405004668,4.0656058130523584e-07,7.318090463494245e-06,ikinci model daha iyi
+amazon,1,D vitamini,2-Grup,LSTM – Holt (ETS),104,2.144992515309952,0.034304281595582346,0.24012997116907642,fark anlamlı değil
+amazon,1,Diğer takviye,2-Grup,LSTM – Holt (ETS),104,0.7054514643521816,0.48212171603912013,0.9642434320782403,fark anlamlı değil
+amazon,1,Kilo yönetimi,2-Grup,LSTM – Holt (ETS),104,-0.4181142368613797,0.6767340235807866,0.9642434320782403,fark anlamlı değil
+amazon,1,Kolajen,2-Grup,LSTM – Holt (ETS),104,3.822092859668858,0.0002267144647625996,0.0036274314362015935,ikinci model daha iyi
+amazon,1,Kreatin,2-Grup,LSTM – Holt (ETS),104,2.999849611339701,0.003387607151166337,0.04472207780776675,ikinci model daha iyi
+amazon,1,Melatonin / uyku,2-Grup,LSTM – Holt (ETS),104,2.232947023991071,0.027716072009118253,0.2217665121122236,fark anlamlı değil
+amazon,1,Mineraller,2-Grup,LSTM – Holt (ETS),104,1.846595308459643,0.0676769098558949,0.33838454927947453,fark anlamlı değil
+amazon,1,Multivitamin,2-Grup,LSTM – Holt (ETS),104,1.8445785736555533,0.06797256941956926,0.33838454927947453,fark anlamlı değil
+amazon,1,Omega-3 / balık yağı,2-Grup,LSTM – Holt (ETS),104,2.1342986006393505,0.03519128994821303,0.24012997116907642,fark anlamlı değil
+amazon,1,Pre-workout / enerji,2-Grup,LSTM – Holt (ETS),104,3.0192763084861096,0.003194434129126196,0.04472207780776675,ikinci model daha iyi
+amazon,1,Probiyotik,2-Grup,LSTM – Holt (ETS),104,2.9410832281166663,0.00403957137217366,0.048474856466083925,ikinci model daha iyi
+amazon,1,Protein,2-Grup,LSTM – Holt (ETS),104,2.6973904619239906,0.008166584243241,0.08166584243241,fark anlamlı değil
+amazon,1,Toplam (gruplardan),1-Toplam,LSTM – Holt (ETS),104,2.280450401489638,0.024640723568024842,0.2217665121122236,fark anlamlı değil
+amazon,1,Toplam takviye,1-Toplam,LSTM – Holt (ETS),104,4.5306787099735235,1.5878317741530016e-05,0.0002699314016060103,ikinci model daha iyi
+amazon,1,Amino asit / BCAA,2-Grup,SARIMAX – Holt (ETS),104,-0.4422094105869274,0.6592648244526881,1.0,fark anlamlı değil
+amazon,1,B vitaminleri,2-Grup,SARIMAX – Holt (ETS),104,-1.7878234580398715,0.07674515891543916,0.9030381910167744,fark anlamlı değil
+amazon,1,Bitkisel,2-Grup,SARIMAX – Holt (ETS),104,-2.073660989557335,0.040605534614208,0.60908301921312,fark anlamlı değil
+amazon,1,C vitamini,2-Grup,SARIMAX – Holt (ETS),104,0.2175135333913542,0.8282384694863125,1.0,fark anlamlı değil
+amazon,1,D vitamini,2-Grup,SARIMAX – Holt (ETS),104,-2.3193088632384944,0.022352291938438525,0.3799889629534549,fark anlamlı değil
+amazon,1,Diğer takviye,2-Grup,SARIMAX – Holt (ETS),104,-1.193880890892924,0.23526696100380323,1.0,fark anlamlı değil
+amazon,1,Kilo yönetimi,2-Grup,SARIMAX – Holt (ETS),104,-2.900146343130872,0.0045600114625468586,0.08208020632584345,fark anlamlı değil
+amazon,1,Kolajen,2-Grup,SARIMAX – Holt (ETS),104,-1.7024250111742065,0.09169195668459444,0.9169195668459444,fark anlamlı değil
+amazon,1,Kreatin,2-Grup,SARIMAX – Holt (ETS),104,0.6781073816990143,0.49922418329110474,1.0,fark anlamlı değil
+amazon,1,Melatonin / uyku,2-Grup,SARIMAX – Holt (ETS),104,-1.7970822020011146,0.0752531825847312,0.9030381910167744,fark anlamlı değil
+amazon,1,Mineraller,2-Grup,SARIMAX – Holt (ETS),104,-1.4622367157975136,0.14672087443067916,1.0,fark anlamlı değil
+amazon,1,Multivitamin,2-Grup,SARIMAX – Holt (ETS),104,-2.1093759755636814,0.03733591756240593,0.5973746809984949,fark anlamlı değil
+amazon,1,Omega-3 / balık yağı,2-Grup,SARIMAX – Holt (ETS),104,-1.148082637520722,0.2535939275670415,1.0,fark anlamlı değil
+amazon,1,Pre-workout / enerji,2-Grup,SARIMAX – Holt (ETS),104,-1.951279188847881,0.053740099061313606,0.741174201032183,fark anlamlı değil
+amazon,1,Probiyotik,2-Grup,SARIMAX – Holt (ETS),104,-0.21720127410423276,0.8284811557213695,1.0,fark anlamlı değil
+amazon,1,Protein,2-Grup,SARIMAX – Holt (ETS),104,-0.5957919049015549,0.5526212199125962,1.0,fark anlamlı değil
+amazon,1,Toplam (gruplardan),1-Toplam,SARIMAX – Holt (ETS),104,-1.6391865151215275,0.10422541941723533,0.9380287747551179,fark anlamlı değil
+amazon,1,Toplam takviye,1-Toplam,SARIMAX – Holt (ETS),104,-1.9579505212439343,0.052941014359441645,0.741174201032183,fark anlamlı değil
+amazon,1,Amino asit / BCAA,2-Grup,Holt (ETS) – Naive,104,-0.7590066820442367,0.4495820372906874,1.0,fark anlamlı değil
+amazon,1,B vitaminleri,2-Grup,Holt (ETS) – Naive,104,-0.08872198769496535,0.9294751372381116,1.0,fark anlamlı değil
+amazon,1,Bitkisel,2-Grup,Holt (ETS) – Naive,104,-0.32686134352315394,0.7444360624163614,1.0,fark anlamlı değil
+amazon,1,C vitamini,2-Grup,Holt (ETS) – Naive,104,0.44899296708969794,0.6543799973578148,1.0,fark anlamlı değil
+amazon,1,D vitamini,2-Grup,Holt (ETS) – Naive,104,1.0991138707539303,0.27428085282861087,1.0,fark anlamlı değil
+amazon,1,Diğer takviye,2-Grup,Holt (ETS) – Naive,104,-0.26122473355533726,0.7944408161290399,1.0,fark anlamlı değil
+amazon,1,Kilo yönetimi,2-Grup,Holt (ETS) – Naive,104,-1.5287646091974467,0.1293881355934014,1.0,fark anlamlı değil
+amazon,1,Kolajen,2-Grup,Holt (ETS) – Naive,104,-1.0963487154701645,0.2754829322474614,1.0,fark anlamlı değil
+amazon,1,Kreatin,2-Grup,Holt (ETS) – Naive,104,-2.900774524144985,0.004551579899711196,0.08192843819480153,fark anlamlı değil
+amazon,1,Melatonin / uyku,2-Grup,Holt (ETS) – Naive,104,-1.641477255780401,0.1037484529078796,1.0,fark anlamlı değil
+amazon,1,Mineraller,2-Grup,Holt (ETS) – Naive,104,-1.0480322543423617,0.2970767806014527,1.0,fark anlamlı değil
+amazon,1,Multivitamin,2-Grup,Holt (ETS) – Naive,104,-0.24748346242836142,0.8050267494784453,1.0,fark anlamlı değil
+amazon,1,Omega-3 / balık yağı,2-Grup,Holt (ETS) – Naive,104,-1.5098180663753025,0.13415152796194663,1.0,fark anlamlı değil
+amazon,1,Pre-workout / enerji,2-Grup,Holt (ETS) – Naive,104,1.10815137018204,0.2703774172826399,1.0,fark anlamlı değil
+amazon,1,Probiyotik,2-Grup,Holt (ETS) – Naive,104,-0.6622992252516131,0.509258673966277,1.0,fark anlamlı değil
+amazon,1,Protein,2-Grup,Holt (ETS) – Naive,104,-1.1601093313085236,0.24868631077170755,1.0,fark anlamlı değil
+amazon,1,Toplam (gruplardan),1-Toplam,Holt (ETS) – Naive,104,0.7286271956867204,0.4678831576082346,1.0,fark anlamlı değil
+amazon,1,Toplam takviye,1-Toplam,Holt (ETS) – Naive,104,0.787586924971306,0.4327470370077893,1.0,fark anlamlı değil
+amazon,4,Amino asit / BCAA,2-Grup,MLP (YSA) – Holt (ETS),101,0.2011041447208324,0.8410256218088068,1.0,fark anlamlı değil
+amazon,4,B vitaminleri,2-Grup,MLP (YSA) – Holt (ETS),101,-1.8931179690282787,0.06123341914868142,0.9797347063789027,fark anlamlı değil
+amazon,4,Bitkisel,2-Grup,MLP (YSA) – Holt (ETS),101,-0.18527384421018533,0.853389514213873,1.0,fark anlamlı değil
+amazon,4,C vitamini,2-Grup,MLP (YSA) – Holt (ETS),101,2.121525531981719,0.03634923813373895,0.6542862864073011,fark anlamlı değil
+amazon,4,D vitamini,2-Grup,MLP (YSA) – Holt (ETS),101,-1.7030080318131928,0.09167282473202544,1.0,fark anlamlı değil
+amazon,4,Diğer takviye,2-Grup,MLP (YSA) – Holt (ETS),101,0.5508918469372913,0.5829365012898431,1.0,fark anlamlı değil
+amazon,4,Kilo yönetimi,2-Grup,MLP (YSA) – Holt (ETS),101,-0.9112446692771846,0.3643578806856882,1.0,fark anlamlı değil
+amazon,4,Kolajen,2-Grup,MLP (YSA) – Holt (ETS),101,0.7049505212342292,0.48247974005333866,1.0,fark anlamlı değil
+amazon,4,Kreatin,2-Grup,MLP (YSA) – Holt (ETS),101,1.871187299895724,0.06424251695888607,0.9797347063789027,fark anlamlı değil
+amazon,4,Melatonin / uyku,2-Grup,MLP (YSA) – Holt (ETS),101,0.46462858823381264,0.6432075029438586,1.0,fark anlamlı değil
+amazon,4,Mineraller,2-Grup,MLP (YSA) – Holt (ETS),101,-0.9306043850309662,0.35429940667745724,1.0,fark anlamlı değil
+amazon,4,Multivitamin,2-Grup,MLP (YSA) – Holt (ETS),101,-0.46413572312248413,0.6435593363620751,1.0,fark anlamlı değil
+amazon,4,Omega-3 / balık yağı,2-Grup,MLP (YSA) – Holt (ETS),101,0.7272271151667861,0.468785962686514,1.0,fark anlamlı değil
+amazon,4,Pre-workout / enerji,2-Grup,MLP (YSA) – Holt (ETS),101,-0.3696552428300978,0.7124210430306929,1.0,fark anlamlı değil
+amazon,4,Probiyotik,2-Grup,MLP (YSA) – Holt (ETS),101,1.9544711001547694,0.05343811713727515,0.9084479913336776,fark anlamlı değil
+amazon,4,Protein,2-Grup,MLP (YSA) – Holt (ETS),101,-0.9992005986119309,0.3201092468289873,1.0,fark anlamlı değil
+amazon,4,Toplam (gruplardan),1-Toplam,MLP (YSA) – Holt (ETS),101,-0.17398472501155093,0.8622291954755833,1.0,fark anlamlı değil
+amazon,4,Toplam takviye,1-Toplam,MLP (YSA) – Holt (ETS),101,-0.44212829617374855,0.6593510915867328,1.0,fark anlamlı değil
+amazon,4,Amino asit / BCAA,2-Grup,LSTM – Holt (ETS),101,1.807706250795066,0.07365851735423677,1.0,fark anlamlı değil
+amazon,4,B vitaminleri,2-Grup,LSTM – Holt (ETS),101,-0.8878459586873694,0.3767541218487289,1.0,fark anlamlı değil
+amazon,4,Bitkisel,2-Grup,LSTM – Holt (ETS),101,1.3366481128070016,0.18437069130648437,1.0,fark anlamlı değil
+amazon,4,C vitamini,2-Grup,LSTM – Holt (ETS),101,2.034416274695372,0.044556868083322036,0.7574667574164746,fark anlamlı değil
+amazon,4,D vitamini,2-Grup,LSTM – Holt (ETS),101,0.4667516775700256,0.6416928574707425,1.0,fark anlamlı değil
+amazon,4,Diğer takviye,2-Grup,LSTM – Holt (ETS),101,-0.07736712368118018,0.9384860820872803,1.0,fark anlamlı değil
+amazon,4,Kilo yönetimi,2-Grup,LSTM – Holt (ETS),101,-0.10274305093628149,0.9183726580507143,1.0,fark anlamlı değil
+amazon,4,Kolajen,2-Grup,LSTM – Holt (ETS),101,1.956201905865742,0.053231005103645264,0.8516960816583242,fark anlamlı değil
+amazon,4,Kreatin,2-Grup,LSTM – Holt (ETS),101,2.487596244847963,0.01451482203366359,0.2612667966059446,fark anlamlı değil
+amazon,4,Melatonin / uyku,2-Grup,LSTM – Holt (ETS),101,0.6691493792441138,0.5049421361022826,1.0,fark anlamlı değil
+amazon,4,Mineraller,2-Grup,LSTM – Holt (ETS),101,0.34857312238719657,0.728142609674756,1.0,fark anlamlı değil
+amazon,4,Multivitamin,2-Grup,LSTM – Holt (ETS),101,0.5873281889596301,0.5583071229458173,1.0,fark anlamlı değil
+amazon,4,Omega-3 / balık yağı,2-Grup,LSTM – Holt (ETS),101,1.6216427694069475,0.10802874604040665,1.0,fark anlamlı değil
+amazon,4,Pre-workout / enerji,2-Grup,LSTM – Holt (ETS),101,-0.13796839673855432,0.8905428275406065,1.0,fark anlamlı değil
+amazon,4,Probiyotik,2-Grup,LSTM – Holt (ETS),101,1.7919761522474407,0.07616112755738974,1.0,fark anlamlı değil
+amazon,4,Protein,2-Grup,LSTM – Holt (ETS),101,0.15991003060842174,0.8732745059476269,1.0,fark anlamlı değil
+amazon,4,Toplam (gruplardan),1-Toplam,LSTM – Holt (ETS),101,0.17463898053905097,0.8617164063199076,1.0,fark anlamlı değil
+amazon,4,Toplam takviye,1-Toplam,LSTM – Holt (ETS),101,1.86985710202536,0.06442895133476412,0.9664342700214618,fark anlamlı değil
+amazon,4,Amino asit / BCAA,2-Grup,SARIMAX – Holt (ETS),101,0.196011214729694,0.8449991529903053,1.0,fark anlamlı değil
+amazon,4,B vitaminleri,2-Grup,SARIMAX – Holt (ETS),101,-1.3123936815987478,0.19239165803418445,1.0,fark anlamlı değil
+amazon,4,Bitkisel,2-Grup,SARIMAX – Holt (ETS),101,0.20909074711389303,0.8348027393349992,1.0,fark anlamlı değil
+amazon,4,C vitamini,2-Grup,SARIMAX – Holt (ETS),101,1.2994609002178488,0.1967735928268339,1.0,fark anlamlı değil
+amazon,4,D vitamini,2-Grup,SARIMAX – Holt (ETS),101,-1.248321398686908,0.2148281992013139,1.0,fark anlamlı değil
+amazon,4,Diğer takviye,2-Grup,SARIMAX – Holt (ETS),101,0.8929452999470758,0.37403030987231883,1.0,fark anlamlı değil
+amazon,4,Kilo yönetimi,2-Grup,SARIMAX – Holt (ETS),101,-1.3792143718317793,0.17090549444325065,1.0,fark anlamlı değil
+amazon,4,Kolajen,2-Grup,SARIMAX – Holt (ETS),101,-1.0886647810347199,0.27891847518941076,1.0,fark anlamlı değil
+amazon,4,Kreatin,2-Grup,SARIMAX – Holt (ETS),101,1.5092711673624923,0.13438270608549033,1.0,fark anlamlı değil
+amazon,4,Melatonin / uyku,2-Grup,SARIMAX – Holt (ETS),101,-1.8317898815440419,0.06995941943078503,1.0,fark anlamlı değil
+amazon,4,Mineraller,2-Grup,SARIMAX – Holt (ETS),101,-0.16557977267520962,0.8688219540620258,1.0,fark anlamlı değil
+amazon,4,Multivitamin,2-Grup,SARIMAX – Holt (ETS),101,-0.8192068012322596,0.41461654233103035,1.0,fark anlamlı değil
+amazon,4,Omega-3 / balık yağı,2-Grup,SARIMAX – Holt (ETS),101,0.49560892983422355,0.621257765418291,1.0,fark anlamlı değil
+amazon,4,Pre-workout / enerji,2-Grup,SARIMAX – Holt (ETS),101,-0.8453735657719568,0.3999204819961811,1.0,fark anlamlı değil
+amazon,4,Probiyotik,2-Grup,SARIMAX – Holt (ETS),101,0.7014918519581967,0.48462546013112284,1.0,fark anlamlı değil
+amazon,4,Protein,2-Grup,SARIMAX – Holt (ETS),101,0.06325740729402235,0.9496878033966416,1.0,fark anlamlı değil
+amazon,4,Toplam (gruplardan),1-Toplam,SARIMAX – Holt (ETS),101,0.015525666943573702,0.987643741451197,1.0,fark anlamlı değil
+amazon,4,Toplam takviye,1-Toplam,SARIMAX – Holt (ETS),101,0.04309418083285413,0.9657123891535783,1.0,fark anlamlı değil
+amazon,4,Amino asit / BCAA,2-Grup,Holt (ETS) – Naive,101,-0.5771927218304441,0.5651064766366388,1.0,fark anlamlı değil
+amazon,4,B vitaminleri,2-Grup,Holt (ETS) – Naive,101,-0.9523003472320732,0.343240822123101,1.0,fark anlamlı değil
+amazon,4,Bitkisel,2-Grup,Holt (ETS) – Naive,101,-0.9855106277150363,0.3267517991252079,1.0,fark anlamlı değil
+amazon,4,C vitamini,2-Grup,Holt (ETS) – Naive,101,-0.8612680437486608,0.391150882955151,1.0,fark anlamlı değil
+amazon,4,D vitamini,2-Grup,Holt (ETS) – Naive,101,-1.1656254440188987,0.24653863768500983,1.0,fark anlamlı değil
+amazon,4,Diğer takviye,2-Grup,Holt (ETS) – Naive,101,-1.6551190253702186,0.10103560431258364,1.0,fark anlamlı değil
+amazon,4,Kilo yönetimi,2-Grup,Holt (ETS) – Naive,101,-2.341556444396743,0.02118692510747172,0.36017772682701926,fark anlamlı değil
+amazon,4,Kolajen,2-Grup,Holt (ETS) – Naive,101,-0.22955065640378233,0.8189098177377657,1.0,fark anlamlı değil
+amazon,4,Kreatin,2-Grup,Holt (ETS) – Naive,101,-3.1032736536219767,0.0024887258438037853,0.044797065188468134,ilk model daha iyi
+amazon,4,Melatonin / uyku,2-Grup,Holt (ETS) – Naive,101,-0.46928671422963125,0.6398863031227298,1.0,fark anlamlı değil
+amazon,4,Mineraller,2-Grup,Holt (ETS) – Naive,101,-0.5407513906719275,0.5898814329064338,1.0,fark anlamlı değil
+amazon,4,Multivitamin,2-Grup,Holt (ETS) – Naive,101,-1.967629668691627,0.05188054751198442,0.8300887601917507,fark anlamlı değil
+amazon,4,Omega-3 / balık yağı,2-Grup,Holt (ETS) – Naive,101,-0.26947620053508187,0.7881185143967347,1.0,fark anlamlı değil
+amazon,4,Pre-workout / enerji,2-Grup,Holt (ETS) – Naive,101,-0.6554295314413486,0.5136962649703141,1.0,fark anlamlı değil
+amazon,4,Probiyotik,2-Grup,Holt (ETS) – Naive,101,-0.8430865422927386,0.40119212602552773,1.0,fark anlamlı değil
+amazon,4,Protein,2-Grup,Holt (ETS) – Naive,101,-0.5782832367603905,0.5643729711145349,1.0,fark anlamlı değil
+amazon,4,Toplam (gruplardan),1-Toplam,Holt (ETS) – Naive,101,-1.2232524196069876,0.22410914390211437,1.0,fark anlamlı değil
+amazon,4,Toplam takviye,1-Toplam,Holt (ETS) – Naive,101,-1.1473666239606042,0.2539677766383029,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,2-Grup,MLP (YSA) – Holt (ETS),52,0.24540130300765786,0.8071305637566675,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),2-Grup,MLP (YSA) – Holt (ETS),52,0.493107041900526,0.6240535790651932,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,2-Grup,MLP (YSA) – Holt (ETS),52,2.76296257285091,0.007947251429027623,0.0715252628612486,fark anlamlı değil
+irpd,1,Demir / folat,2-Grup,MLP (YSA) – Holt (ETS),52,-0.5389314057768647,0.5922790899040589,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,2-Grup,MLP (YSA) – Holt (ETS),52,2.297019441705085,0.02575693455760832,0.20605547646086655,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,2-Grup,MLP (YSA) – Holt (ETS),52,-1.0187247528860428,0.3131421220798643,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,2-Grup,MLP (YSA) – Holt (ETS),52,1.1848954301352075,0.2415510422107647,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),1-Toplam,MLP (YSA) – Holt (ETS),52,1.8649219159183812,0.06795103633348167,0.47565725433437167,fark anlamlı değil
+irpd,1,Toplam takviye,1-Toplam,MLP (YSA) – Holt (ETS),52,0.9834081806369066,0.3300490620551868,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,2-Grup,LSTM – Holt (ETS),52,3.038932518025959,0.003739291800775377,0.029914334406203016,ikinci model daha iyi
+irpd,1,Beslenme sütleri (yetişkin / hamile),2-Grup,LSTM – Holt (ETS),52,-1.481894700776853,0.14452115197547877,0.6751349219567253,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,2-Grup,LSTM – Holt (ETS),52,3.552100386920994,0.0008330129082108692,0.007497116173897823,ikinci model daha iyi
+irpd,1,Demir / folat,2-Grup,LSTM – Holt (ETS),52,1.518645967096739,0.13502698439134506,0.6751349219567253,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,2-Grup,LSTM – Holt (ETS),52,1.7646028061900376,0.08361858136485048,0.5853300695539534,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,2-Grup,LSTM – Holt (ETS),52,0.2255676313197218,0.8224392072683605,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,2-Grup,LSTM – Holt (ETS),52,-0.41380637937299897,0.68075098509284,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),1-Toplam,LSTM – Holt (ETS),52,1.7412750285661323,0.08766508173426997,0.5853300695539534,fark anlamlı değil
+irpd,1,Toplam takviye,1-Toplam,LSTM – Holt (ETS),52,0.7185677847327436,0.4756866157589366,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,2-Grup,SARIMAX – Holt (ETS),52,4.709691253504232,1.944887165665701e-05,0.0001750398449099131,ikinci model daha iyi
+irpd,1,Beslenme sütleri (yetişkin / hamile),2-Grup,SARIMAX – Holt (ETS),52,1.50354516974193,0.13886625577707581,0.8331975346624549,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,2-Grup,SARIMAX – Holt (ETS),52,2.996466460783861,0.00421018365904849,0.03368146927238792,ikinci model daha iyi
+irpd,1,Demir / folat,2-Grup,SARIMAX – Holt (ETS),52,-0.7709180597922316,0.4443124835476418,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,2-Grup,SARIMAX – Holt (ETS),52,2.5757206540867927,0.012944229462703743,0.09060960623892621,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,2-Grup,SARIMAX – Holt (ETS),52,0.32959674305971326,0.7430546002334675,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,2-Grup,SARIMAX – Holt (ETS),52,-0.3890240562443713,0.6988779154888388,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),1-Toplam,SARIMAX – Holt (ETS),52,0.9291395112141363,0.3571938000049896,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,1-Toplam,SARIMAX – Holt (ETS),52,0.24249332035773796,0.8093704954352094,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,2-Grup,Holt (ETS) – Naive,52,-1.9394110753536018,0.05799249967836282,0.0735467423452044,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),2-Grup,Holt (ETS) – Naive,52,-2.9969318651846644,0.00420473537630642,0.027224549753747485,ilk model daha iyi
+irpd,1,C vitamini / bağışıklık,2-Grup,Holt (ETS) – Naive,52,-3.02489370061587,0.003889221393392498,0.027224549753747485,ilk model daha iyi
+irpd,1,Demir / folat,2-Grup,Holt (ETS) – Naive,52,-3.388996230076658,0.001360153969792749,0.011089763930231773,ilk model daha iyi
+irpd,1,Herbal / jamu / bal,2-Grup,Holt (ETS) – Naive,52,-3.4221747215631986,0.0012321959922479747,0.011089763930231773,ilk model daha iyi
+irpd,1,Kalsiyum / eklem / D,2-Grup,Holt (ETS) – Naive,52,-2.3688370668602565,0.02166945691401133,0.0735467423452044,fark anlamlı değil
+irpd,1,Multivitamin / tonik,2-Grup,Holt (ETS) – Naive,52,-2.806955084797365,0.007066511664455114,0.035332558322275574,ilk model daha iyi
+irpd,1,Toplam (gruplardan),1-Toplam,Holt (ETS) – Naive,52,-2.435925353926629,0.0183866855863011,0.0735467423452044,fark anlamlı değil
+irpd,1,Toplam takviye,1-Toplam,Holt (ETS) – Naive,52,-2.257033854986305,0.028318739504239784,0.0735467423452044,fark anlamlı değil
+irpd,4,B vitaminleri,2-Grup,MLP (YSA) – Holt (ETS),49,-0.49070933792327043,0.6258679865166623,1.0,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),2-Grup,MLP (YSA) – Holt (ETS),49,1.0121715717770015,0.3165311890301164,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,2-Grup,MLP (YSA) – Holt (ETS),49,2.164719998460017,0.03541230036752218,0.28329840294017744,fark anlamlı değil
+irpd,4,Demir / folat,2-Grup,MLP (YSA) – Holt (ETS),49,-0.5052663690497192,0.6156840171471292,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,2-Grup,MLP (YSA) – Holt (ETS),49,2.524244505992529,0.014956338883273728,0.13460704994946354,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,2-Grup,MLP (YSA) – Holt (ETS),49,-0.7410710849520077,0.46226058199906195,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,2-Grup,MLP (YSA) – Holt (ETS),49,0.771247571440111,0.444340383334821,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),1-Toplam,MLP (YSA) – Holt (ETS),49,1.9797904317224402,0.05347651032360969,0.37433557226526787,fark anlamlı değil
+irpd,4,Toplam takviye,1-Toplam,MLP (YSA) – Holt (ETS),49,1.3699619884758734,0.17707319150043024,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,2-Grup,LSTM – Holt (ETS),49,2.0841564402343433,0.04249195898407893,0.33993567187263146,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),2-Grup,LSTM – Holt (ETS),49,-0.9166245528031767,0.3639219858326428,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,2-Grup,LSTM – Holt (ETS),49,2.829703626239362,0.006782511676630391,0.06104260508967352,fark anlamlı değil
+irpd,4,Demir / folat,2-Grup,LSTM – Holt (ETS),49,0.25777963613050453,0.7976789788093057,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,2-Grup,LSTM – Holt (ETS),49,1.535980429168084,0.13110927722383137,0.9177649405668196,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,2-Grup,LSTM – Holt (ETS),49,0.4700133288783152,0.6404739942386608,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,2-Grup,LSTM – Holt (ETS),49,-0.18567525350419037,0.8534818514179746,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),1-Toplam,LSTM – Holt (ETS),49,1.4021699731396156,0.16729876075019484,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,1-Toplam,LSTM – Holt (ETS),49,1.1184575655749853,0.2689379781990506,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,2-Grup,SARIMAX – Holt (ETS),49,3.5758246391517376,0.0008088217334867362,0.007279395601380626,ikinci model daha iyi
+irpd,4,Beslenme sütleri (yetişkin / hamile),2-Grup,SARIMAX – Holt (ETS),49,2.3228470345117582,0.024472689724328662,0.17130882807030062,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,2-Grup,SARIMAX – Holt (ETS),49,2.4424969506059133,0.018318055659694098,0.14654444527755278,fark anlamlı değil
+irpd,4,Demir / folat,2-Grup,SARIMAX – Holt (ETS),49,-0.984930462058937,0.32959707252015197,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,2-Grup,SARIMAX – Holt (ETS),49,1.4741627931206256,0.14696654023630612,0.8817992414178367,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,2-Grup,SARIMAX – Holt (ETS),49,0.30522471006389806,0.7615146947288481,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,2-Grup,SARIMAX – Holt (ETS),49,-0.1886053779091416,0.8511972851661,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),1-Toplam,SARIMAX – Holt (ETS),49,0.5774662176747423,0.566323557631173,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,1-Toplam,SARIMAX – Holt (ETS),49,-0.5066714083650453,0.6147050486687003,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,2-Grup,Holt (ETS) – Naive,49,-1.1602998711682158,0.2516653887760595,0.34638967837451295,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),2-Grup,Holt (ETS) – Naive,49,-3.183477592666241,0.002554594071195171,0.015327564427171026,ilk model daha iyi
+irpd,4,C vitamini / bağışıklık,2-Grup,Holt (ETS) – Naive,49,-2.876663932087446,0.005979459876915585,0.02391783950766234,ilk model daha iyi
+irpd,4,Demir / folat,2-Grup,Holt (ETS) – Naive,49,-1.3825734081741667,0.17319483918725648,0.34638967837451295,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,2-Grup,Holt (ETS) – Naive,49,-4.063059228165345,0.00017847005220083563,0.0016062304698075207,ilk model daha iyi
+irpd,4,Kalsiyum / eklem / D,2-Grup,Holt (ETS) – Naive,49,-2.0125176983530877,0.049794247353107744,0.14938274205932323,fark anlamlı değil
+irpd,4,Multivitamin / tonik,2-Grup,Holt (ETS) – Naive,49,-3.078924215517774,0.003430914085332303,0.017154570426661516,ilk model daha iyi
+irpd,4,Toplam (gruplardan),1-Toplam,Holt (ETS) – Naive,49,-3.871287219542421,0.0003267030301032955,0.002613624240826364,ilk model daha iyi
+irpd,4,Toplam takviye,1-Toplam,Holt (ETS) – Naive,49,-3.742750882415333,0.0004865531538364974,0.003405872076855482,ilk model daha iyi

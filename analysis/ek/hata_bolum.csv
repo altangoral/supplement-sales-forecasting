@@ -1,0 +1,25 @@
+seri,model,bolum,MAE_yuzde,n
+Toplam takviye,LSTM,Eğitim,7.826671123504639,115
+Toplam takviye,LSTM,Doğrulama,9.019734382629395,20
+Toplam takviye,LSTM,Test,9.801979064941406,13
+Toplam takviye,MLP,Eğitim,8.830375141559568,115
+Toplam takviye,MLP,Doğrulama,11.132519816012366,20
+Toplam takviye,MLP,Test,9.772625539926327,13
+Toplam takviye,Holt,Eğitim,9.905898409159441,115
+Toplam takviye,Naive,Eğitim,12.287373140139714,115
+Toplam takviye,Holt,Doğrulama,10.042382991456948,20
+Toplam takviye,Naive,Doğrulama,11.743804603049272,20
+Toplam takviye,Holt,Test,8.711619556123026,13
+Toplam takviye,Naive,Test,11.478665371669283,13
+C vitamini / bağışıklık,LSTM,Eğitim,18.503847122192383,115
+C vitamini / bağışıklık,LSTM,Doğrulama,16.965206146240234,20
+C vitamini / bağışıklık,LSTM,Test,12.055143356323242,13
+C vitamini / bağışıklık,MLP,Eğitim,19.14395852987737,115
+C vitamini / bağışıklık,MLP,Doğrulama,20.553176582502783,20
+C vitamini / bağışıklık,MLP,Test,13.681896949203953,13
+C vitamini / bağışıklık,Holt,Eğitim,19.290460016679493,115
+C vitamini / bağışıklık,Naive,Eğitim,23.16129885339544,115
+C vitamini / bağışıklık,Holt,Doğrulama,17.059052392217623,20
+C vitamini / bağışıklık,Naive,Doğrulama,20.599359573529004,20
+C vitamini / bağışıklık,Holt,Test,11.912294863089496,13
+C vitamini / bağışıklık,Naive,Test,17.258139177996526,13

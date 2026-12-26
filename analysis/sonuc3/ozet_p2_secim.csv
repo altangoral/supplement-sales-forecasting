@@ -1,0 +1,4 @@
+veri,model,takvimsiz_secim_yuzde,n
+irpd,LSTM,68.75,32
+irpd,MLP,65.625,32
+irpd,SARIMAX,53.125,32

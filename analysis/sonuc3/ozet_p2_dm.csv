@@ -1,0 +1,181 @@
+veri,h,seri,model,n,dm_t,p,p_holm,sonuc
+irpd,1,B vitaminleri,MLP (YSA),52,0.24540130300765786,0.8071305637566675,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),MLP (YSA),52,0.493107041900526,0.6240535790651932,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,MLP (YSA),52,2.76296257285091,0.007947251429027623,0.0715252628612486,fark anlamlı değil
+irpd,1,Demir / folat,MLP (YSA),52,-0.5389314057768647,0.5922790899040589,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,MLP (YSA),52,2.297019441705085,0.02575693455760832,0.20605547646086655,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,MLP (YSA),52,-1.0187247528860428,0.3131421220798643,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,MLP (YSA),52,1.1848954301352075,0.2415510422107647,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),MLP (YSA),52,1.8649219159183812,0.06795103633348167,0.47565725433437167,fark anlamlı değil
+irpd,1,Toplam takviye,MLP (YSA),52,0.9834081806369066,0.3300490620551868,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,LSTM,52,3.038932518025959,0.003739291800775377,0.029914334406203016,Holt daha iyi
+irpd,1,Beslenme sütleri (yetişkin / hamile),LSTM,52,-1.481894700776853,0.14452115197547877,0.6751349219567253,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,LSTM,52,3.552100386920994,0.0008330129082108692,0.007497116173897823,Holt daha iyi
+irpd,1,Demir / folat,LSTM,52,1.518645967096739,0.13502698439134506,0.6751349219567253,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,LSTM,52,1.7646028061900376,0.08361858136485048,0.5853300695539534,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,LSTM,52,0.2255676313197218,0.8224392072683605,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,LSTM,52,-0.41380637937299897,0.68075098509284,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),LSTM,52,1.7412750285661323,0.08766508173426997,0.5853300695539534,fark anlamlı değil
+irpd,1,Toplam takviye,LSTM,52,0.7185677847327436,0.4756866157589366,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,SARIMAX,52,4.709691253504232,1.944887165665701e-05,0.0001750398449099131,Holt daha iyi
+irpd,1,Beslenme sütleri (yetişkin / hamile),SARIMAX,52,1.50354516974193,0.13886625577707581,0.8331975346624549,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,SARIMAX,52,2.996466460783861,0.00421018365904849,0.03368146927238792,Holt daha iyi
+irpd,1,Demir / folat,SARIMAX,52,-0.7709180597922316,0.4443124835476418,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,SARIMAX,52,2.5757206540867927,0.012944229462703743,0.09060960623892621,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,SARIMAX,52,0.32959674305971326,0.7430546002334675,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,SARIMAX,52,-0.3890240562443713,0.6988779154888388,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),SARIMAX,52,0.9291395112141363,0.3571938000049896,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,SARIMAX,52,0.24249332035773796,0.8093704954352094,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,MLP (P2),52,0.022787338526741578,0.9819088328370108,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),MLP (P2),52,0.39348178759148117,0.6956038811926187,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,MLP (P2),52,3.199800771157253,0.0023665187227766764,0.021298668504990088,Holt daha iyi
+irpd,1,Demir / folat,MLP (P2),52,0.07759983666812213,0.9384500231449999,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,MLP (P2),52,2.1604149941788218,0.03546247599500842,0.2836998079600674,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,MLP (P2),52,-0.9350942938787259,0.3541463864500557,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,MLP (P2),52,1.3839571546323244,0.17239858973342806,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),MLP (P2),52,1.6748264444122327,0.10009045281220674,0.7006331696854472,fark anlamlı değil
+irpd,1,Toplam takviye,MLP (P2),52,0.8071021890326437,0.42335579115800037,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,LSTM (P2),52,-0.8510129693365068,0.3987402626013929,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),LSTM (P2),52,-0.4249685500665211,0.672647290174395,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,LSTM (P2),52,0.648482154796393,0.5195824789331231,1.0,fark anlamlı değil
+irpd,1,Demir / folat,LSTM (P2),52,1.8251170204166671,0.0738423998695851,0.5907391989566808,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,LSTM (P2),52,0.7962373889806773,0.4295849593630462,1.0,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,LSTM (P2),52,-2.8962564233269954,0.005549503896224211,0.0499455350660179,model daha iyi
+irpd,1,Multivitamin / tonik,LSTM (P2),52,-0.2872988090211176,0.775047673923765,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),LSTM (P2),52,0.8477187364705466,0.40055560344836905,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,LSTM (P2),52,0.9273448733627991,0.35811554693384834,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,SARIMAX (P2),52,-0.0180798174735836,0.9856457263514301,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),SARIMAX (P2),52,0.9391947231848857,0.3520578159552695,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,SARIMAX (P2),52,2.3939646673651214,0.020382878320031154,0.16306302656024924,fark anlamlı değil
+irpd,1,Demir / folat,SARIMAX (P2),52,0.07927373207179805,0.9371251402463214,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,SARIMAX (P2),52,2.5757206540867927,0.012944229462703743,0.11649806516433368,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,SARIMAX (P2),52,-1.0244242220151458,0.3104696288276705,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,SARIMAX (P2),52,-0.3890240562443713,0.6988779154888388,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),SARIMAX (P2),52,0.33714024994663866,0.7373947532379113,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,SARIMAX (P2),52,0.24249332035773796,0.8093704954352094,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,MLP takvimsiz,52,0.022787338526741578,0.9819088328370108,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),MLP takvimsiz,52,1.086207185914482,0.2824947958643562,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,MLP takvimsiz,52,3.199800771157253,0.0023665187227766764,0.021298668504990088,Holt daha iyi
+irpd,1,Demir / folat,MLP takvimsiz,52,0.6780757622431758,0.5007887219687451,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,MLP takvimsiz,52,0.5740919782156423,0.5684290550536167,1.0,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,MLP takvimsiz,52,-0.9350942938787259,0.3541463864500557,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,MLP takvimsiz,52,0.019590699015806356,0.9844463288771713,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),MLP takvimsiz,52,-0.01999251808317028,0.9841273550010469,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,MLP takvimsiz,52,0.6330965757233538,0.5294993658913177,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,LSTM takvimsiz,52,-0.8510129693365068,0.3987402626013929,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),LSTM takvimsiz,52,-0.25891869248799,0.7967401750676237,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,LSTM takvimsiz,52,0.648482154796393,0.5195824789331231,1.0,fark anlamlı değil
+irpd,1,Demir / folat,LSTM takvimsiz,52,1.3562907239879698,0.18098108057918139,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,LSTM takvimsiz,52,-0.7712933847600875,0.44409202245352314,1.0,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,LSTM takvimsiz,52,-2.8962564233269954,0.005549503896224211,0.0499455350660179,model daha iyi
+irpd,1,Multivitamin / tonik,LSTM takvimsiz,52,-1.182928010717045,0.2423229483713991,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),LSTM takvimsiz,52,0.7335357602153115,0.46659046428822193,1.0,fark anlamlı değil
+irpd,1,Toplam takviye,LSTM takvimsiz,52,-0.5115301710743022,0.6111876227794562,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,MLP takvimli,52,0.24540130300765786,0.8071305637566675,1.0,fark anlamlı değil
+irpd,1,Beslenme sütleri (yetişkin / hamile),MLP takvimli,52,0.493107041900526,0.6240535790651932,1.0,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,MLP takvimli,52,2.76296257285091,0.007947251429027623,0.0715252628612486,fark anlamlı değil
+irpd,1,Demir / folat,MLP takvimli,52,-0.5389314057768647,0.5922790899040589,1.0,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,MLP takvimli,52,2.297019441705085,0.02575693455760832,0.20605547646086655,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,MLP takvimli,52,-1.0187247528860428,0.3131421220798643,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,MLP takvimli,52,1.1848954301352075,0.2415510422107647,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),MLP takvimli,52,1.8649219159183794,0.06795103633348196,0.47565725433437367,fark anlamlı değil
+irpd,1,Toplam takviye,MLP takvimli,52,0.9834081806369066,0.3300490620551868,1.0,fark anlamlı değil
+irpd,1,B vitaminleri,LSTM takvimli,52,3.038932518025959,0.003739291800775377,0.029914334406203016,Holt daha iyi
+irpd,1,Beslenme sütleri (yetişkin / hamile),LSTM takvimli,52,-1.481894700776853,0.14452115197547877,0.6751349219567253,fark anlamlı değil
+irpd,1,C vitamini / bağışıklık,LSTM takvimli,52,3.552100386920994,0.0008330129082108692,0.007497116173897823,Holt daha iyi
+irpd,1,Demir / folat,LSTM takvimli,52,1.518645967096739,0.13502698439134506,0.6751349219567253,fark anlamlı değil
+irpd,1,Herbal / jamu / bal,LSTM takvimli,52,1.7646028061900376,0.08361858136485048,0.5853300695539534,fark anlamlı değil
+irpd,1,Kalsiyum / eklem / D,LSTM takvimli,52,0.2255676313197218,0.8224392072683605,1.0,fark anlamlı değil
+irpd,1,Multivitamin / tonik,LSTM takvimli,52,-0.41380637937299897,0.68075098509284,1.0,fark anlamlı değil
+irpd,1,Toplam (gruplardan),LSTM takvimli,52,1.741275028566132,0.08766508173426997,0.5853300695539534,fark anlamlı değil
+irpd,1,Toplam takviye,LSTM takvimli,52,0.7185677847327436,0.4756866157589366,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,MLP (YSA),49,-0.49070933792327043,0.6258679865166623,1.0,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),MLP (YSA),49,1.0121715717770015,0.3165311890301164,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,MLP (YSA),49,2.164719998460017,0.03541230036752218,0.28329840294017744,fark anlamlı değil
+irpd,4,Demir / folat,MLP (YSA),49,-0.5052663690497192,0.6156840171471292,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,MLP (YSA),49,2.524244505992529,0.014956338883273728,0.13460704994946354,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,MLP (YSA),49,-0.7410710849520077,0.46226058199906195,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,MLP (YSA),49,0.771247571440111,0.444340383334821,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),MLP (YSA),49,1.9797904317224402,0.05347651032360969,0.37433557226526787,fark anlamlı değil
+irpd,4,Toplam takviye,MLP (YSA),49,1.3699619884758734,0.17707319150043024,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,LSTM,49,2.0841564402343433,0.04249195898407893,0.33993567187263146,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),LSTM,49,-0.9166245528031767,0.3639219858326428,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,LSTM,49,2.829703626239362,0.006782511676630391,0.06104260508967352,fark anlamlı değil
+irpd,4,Demir / folat,LSTM,49,0.25777963613050453,0.7976789788093057,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,LSTM,49,1.535980429168084,0.13110927722383137,0.9177649405668196,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,LSTM,49,0.4700133288783152,0.6404739942386608,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,LSTM,49,-0.18567525350419037,0.8534818514179746,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),LSTM,49,1.4021699731396156,0.16729876075019484,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,LSTM,49,1.1184575655749853,0.2689379781990506,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,SARIMAX,49,3.5758246391517376,0.0008088217334867362,0.007279395601380626,Holt daha iyi
+irpd,4,Beslenme sütleri (yetişkin / hamile),SARIMAX,49,2.3228470345117582,0.024472689724328662,0.17130882807030062,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,SARIMAX,49,2.4424969506059133,0.018318055659694098,0.14654444527755278,fark anlamlı değil
+irpd,4,Demir / folat,SARIMAX,49,-0.984930462058937,0.32959707252015197,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,SARIMAX,49,1.4741627931206256,0.14696654023630612,0.8817992414178367,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,SARIMAX,49,0.30522471006389806,0.7615146947288481,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,SARIMAX,49,-0.1886053779091416,0.8511972851661,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),SARIMAX,49,0.5774662176747423,0.566323557631173,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,SARIMAX,49,-0.5066714083650453,0.6147050486687003,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,MLP (P2),49,-1.4323014722078329,0.15853803132002284,0.951228187920137,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),MLP (P2),49,0.43447402439727123,0.6658912210594958,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,MLP (P2),49,2.0302625281613045,0.04789094328068398,0.33523660296478786,fark anlamlı değil
+irpd,4,Demir / folat,MLP (P2),49,-0.09520702186970632,0.9245467526499557,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,MLP (P2),49,3.0415856095706255,0.003807204705000903,0.03426484234500812,Holt daha iyi
+irpd,4,Kalsiyum / eklem / D,MLP (P2),49,-0.9405567142117686,0.35164157167060467,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,MLP (P2),49,1.323734631678988,0.19186122651866477,0.9593061325933239,fark anlamlı değil
+irpd,4,Toplam (gruplardan),MLP (P2),49,2.420035468930321,0.019354290438435107,0.15483432350748086,fark anlamlı değil
+irpd,4,Toplam takviye,MLP (P2),49,0.859856356992473,0.3941425630402024,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,LSTM (P2),49,-1.9843696910449222,0.05294756067974731,0.4765280461177258,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),LSTM (P2),49,0.8706554824086497,0.3882759249970553,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,LSTM (P2),49,-0.2591707339818859,0.7966118017088585,1.0,fark anlamlı değil
+irpd,4,Demir / folat,LSTM (P2),49,0.6253316671253003,0.5347152816612251,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,LSTM (P2),49,-0.09254642329409377,0.9266490983286816,1.0,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,LSTM (P2),49,-1.887672777476038,0.06512352641185824,0.5209882112948659,fark anlamlı değil
+irpd,4,Multivitamin / tonik,LSTM (P2),49,0.2140049261700804,0.8314497128460261,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),LSTM (P2),49,0.5473086690558508,0.5867025683772655,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,LSTM (P2),49,-0.8096779503121324,0.42212108595675635,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,SARIMAX (P2),49,-1.1850936354582382,0.24181474464535138,1.0,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),SARIMAX (P2),49,1.4385565643527898,0.15676506562144718,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,SARIMAX (P2),49,1.543616433663293,0.12924917607933348,1.0,fark anlamlı değil
+irpd,4,Demir / folat,SARIMAX (P2),49,-0.781476232731152,0.43836014204690626,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,SARIMAX (P2),49,1.4741627931206256,0.14696654023630612,1.0,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,SARIMAX (P2),49,-1.1770305096197842,0.24498708073804393,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,SARIMAX (P2),49,-0.1886053779091416,0.8511972851661,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),SARIMAX (P2),49,-0.11339136138237862,0.9101932255739856,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,SARIMAX (P2),49,-0.5066714083650453,0.6147050486687003,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,MLP takvimsiz,49,-1.4323014722078329,0.15853803132002284,1.0,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),MLP takvimsiz,49,0.9556442575717553,0.3440404032016173,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,MLP takvimsiz,49,2.0302625281613045,0.04789094328068398,0.38312754624547185,fark anlamlı değil
+irpd,4,Demir / folat,MLP takvimsiz,49,2.2906617341667648,0.026417089177869398,0.23775380260082457,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,MLP takvimsiz,49,0.130045323392377,0.897074031004838,1.0,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,MLP takvimsiz,49,-0.9405567142117686,0.35164157167060467,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,MLP takvimsiz,49,-0.3868896739179797,0.7005478847891397,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),MLP takvimsiz,49,0.05080554538165287,0.9596913082690506,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,MLP takvimsiz,49,-0.17493737161346126,0.8618646816638009,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,LSTM takvimsiz,49,-1.9843696910449222,0.05294756067974731,0.4235804854379785,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),LSTM takvimsiz,49,0.8002711402924796,0.42749686830205114,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,LSTM takvimsiz,49,-0.2591707339818859,0.7966118017088585,1.0,fark anlamlı değil
+irpd,4,Demir / folat,LSTM takvimsiz,49,0.9559366643393167,0.34389416387365723,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,LSTM takvimsiz,49,-2.1142874597645585,0.03971116165044452,0.3574004548540007,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,LSTM takvimsiz,49,-1.887672777476038,0.06512352641185824,0.4558646848830077,fark anlamlı değil
+irpd,4,Multivitamin / tonik,LSTM takvimsiz,49,0.009299534241753313,0.992618696166489,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),LSTM takvimsiz,49,0.9202492304473496,0.36204445886095493,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,LSTM takvimsiz,49,-0.9583471156162272,0.34269020189885996,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,MLP takvimli,49,-0.49070933792327043,0.6258679865166623,1.0,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),MLP takvimli,49,1.0121715717770015,0.3165311890301164,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,MLP takvimli,49,2.164719998460017,0.03541230036752218,0.28329840294017744,fark anlamlı değil
+irpd,4,Demir / folat,MLP takvimli,49,-0.5052663690497192,0.6156840171471292,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,MLP takvimli,49,2.524244505992529,0.014956338883273728,0.13460704994946354,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,MLP takvimli,49,-0.7410710849520077,0.46226058199906195,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,MLP takvimli,49,0.771247571440111,0.444340383334821,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),MLP takvimli,49,1.979790431722438,0.05347651032360998,0.3743355722652698,fark anlamlı değil
+irpd,4,Toplam takviye,MLP takvimli,49,1.3699619884758734,0.17707319150043024,1.0,fark anlamlı değil
+irpd,4,B vitaminleri,LSTM takvimli,49,2.0841564402343433,0.04249195898407893,0.33993567187263146,fark anlamlı değil
+irpd,4,Beslenme sütleri (yetişkin / hamile),LSTM takvimli,49,-0.9166245528031767,0.3639219858326428,1.0,fark anlamlı değil
+irpd,4,C vitamini / bağışıklık,LSTM takvimli,49,2.829703626239362,0.006782511676630391,0.06104260508967352,fark anlamlı değil
+irpd,4,Demir / folat,LSTM takvimli,49,0.25777963613050453,0.7976789788093057,1.0,fark anlamlı değil
+irpd,4,Herbal / jamu / bal,LSTM takvimli,49,1.535980429168084,0.13110927722383137,0.9177649405668196,fark anlamlı değil
+irpd,4,Kalsiyum / eklem / D,LSTM takvimli,49,0.4700133288783152,0.6404739942386608,1.0,fark anlamlı değil
+irpd,4,Multivitamin / tonik,LSTM takvimli,49,-0.18567525350419037,0.8534818514179746,1.0,fark anlamlı değil
+irpd,4,Toplam (gruplardan),LSTM takvimli,49,1.402169973139615,0.16729876075019506,1.0,fark anlamlı değil
+irpd,4,Toplam takviye,LSTM takvimli,49,1.1184575655749853,0.2689379781990506,1.0,fark anlamlı değil

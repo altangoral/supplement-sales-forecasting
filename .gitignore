@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+# data that must not be redistributed
+analysis/raw_dataset/
+analysis/amazon_ozet/
+amazon_ozet.zip
+*.jsonl.gz
+analysis/sonuc2/amazon_p*.csv
+analysis/sonuc2/ogrenme_*.csv
+analysis/yeni/

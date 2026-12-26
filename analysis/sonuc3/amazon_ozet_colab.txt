@@ -1,0 +1,55 @@
+== Holt'a karşı (yön)
+      veri  h           model  seri_sayisi  holttan_iyi  medyan_fark_yuzde  medyan_MASE  holt_medyan_MASE
+0   amazon  1       MLP (YSA)           17            2             13.651        1.163             1.079
+1   amazon  1            LSTM           17            1             17.600        1.289             1.079
+2   amazon  1         SARIMAX           17           15             -6.132        0.987             1.079
+3   amazon  1        MLP (P2)           17            1             11.332        1.145             1.079
+4   amazon  1       LSTM (P2)           17            2             14.251        1.262             1.079
+5   amazon  1    SARIMAX (P2)           17           15             -6.132        0.987             1.079
+6   amazon  1   MLP takvimsiz           17            0             10.688        1.178             1.079
+7   amazon  1  LSTM takvimsiz           17            4              4.231        1.088             1.079
+8   amazon  1    MLP takvimli           17            2             13.651        1.163             1.079
+9   amazon  1   LSTM takvimli           17            1             17.600        1.289             1.079
+10  amazon  4       MLP (YSA)           17            9             -1.927        1.425             1.452
+11  amazon  4            LSTM           17            5              4.328        1.586             1.452
+12  amazon  4         SARIMAX           17            8              0.558        1.485             1.452
+13  amazon  4        MLP (P2)           17            8              0.273        1.445             1.452
+14  amazon  4       LSTM (P2)           17            5              4.460        1.569             1.452
+15  amazon  4    SARIMAX (P2)           17            8              0.558        1.485             1.452
+16  amazon  4   MLP takvimsiz           17            8              0.695        1.583             1.452
+17  amazon  4  LSTM takvimsiz           17            9             -2.595        1.450             1.452
+18  amazon  4    MLP takvimli           17            9             -1.927        1.425             1.452
+19  amazon  4   LSTM takvimli           17            5              4.328        1.586             1.452
+
+== Holt'a karşı (anlamlılık)
+sonuc                    Holt daha iyi  fark anlamlı değil
+veri   h model                                            
+amazon 1 LSTM                        5                  13
+         LSTM (P2)                   5                  13
+         LSTM takvimli               5                  13
+         LSTM takvimsiz              2                  16
+         MLP (P2)                    4                  14
+         MLP (YSA)                   2                  16
+         MLP takvimli                2                  16
+         MLP takvimsiz               2                  16
+         SARIMAX                     0                  18
+         SARIMAX (P2)                0                  18
+       4 LSTM                        0                  18
+         LSTM (P2)                   0                  18
+         LSTM takvimli               0                  18
+         LSTM takvimsiz              1                  17
+         MLP (P2)                    0                  18
+         MLP (YSA)                   0                  18
+         MLP takvimli                0                  18
+         MLP takvimsiz               0                  18
+         SARIMAX                     0                  18
+         SARIMAX (P2)                0                  18
+
+== seçim
+     veri    model  takvimsiz_secim_yuzde   n
+0  amazon     LSTM                   38.2  68
+1  amazon      MLP                   33.8  68
+2  amazon  SARIMAX                    1.5  68
+
+
+python 3.13.18 tf 2.22.0 sklearn 1.6.1 statsmodels 0.15.0 numpy 2.4.6 pandas 2.2.3 cekirdek 8 ram_gb 51 calisma_zamani Colab-CPU

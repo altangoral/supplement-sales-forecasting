@@ -1,0 +1,21 @@
+veri,h,model,seri_sayisi,holttan_iyi,medyan_fark_yuzde,medyan_MASE,holt_medyan_MASE
+amazon,1,MLP (YSA),17,2,13.651,1.163,1.079
+amazon,1,LSTM,17,1,17.6,1.289,1.079
+amazon,1,SARIMAX,17,15,-6.132,0.987,1.079
+amazon,1,MLP (P2),17,1,11.332,1.145,1.079
+amazon,1,LSTM (P2),17,2,14.251,1.262,1.079
+amazon,1,SARIMAX (P2),17,15,-6.132,0.987,1.079
+amazon,1,MLP takvimsiz,17,0,10.688,1.178,1.079
+amazon,1,LSTM takvimsiz,17,4,4.231,1.088,1.079
+amazon,1,MLP takvimli,17,2,13.651,1.163,1.079
+amazon,1,LSTM takvimli,17,1,17.6,1.289,1.079
+amazon,4,MLP (YSA),17,9,-1.927,1.425,1.452
+amazon,4,LSTM,17,5,4.328,1.586,1.452
+amazon,4,SARIMAX,17,8,0.558,1.485,1.452
+amazon,4,MLP (P2),17,8,0.273,1.445,1.452
+amazon,4,LSTM (P2),17,5,4.46,1.569,1.452
+amazon,4,SARIMAX (P2),17,8,0.558,1.485,1.452
+amazon,4,MLP takvimsiz,17,8,0.695,1.583,1.452
+amazon,4,LSTM takvimsiz,17,9,-2.595,1.45,1.452
+amazon,4,MLP takvimli,17,9,-1.927,1.425,1.452
+amazon,4,LSTM takvimli,17,5,4.328,1.586,1.452

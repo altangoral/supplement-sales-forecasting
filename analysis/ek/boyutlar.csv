@@ -1,0 +1,3 @@
+seri,lstm_parametre,egitim_satiri,dogrulama_satiri,test_satiri,girdi_mlp,lstm_adim,lstm_ozellik,mlp_secilen
+Toplam takviye,1553,115,20,13,14,8,7,"(32, 16)"
+C vitamini / bağışıklık,1553,115,20,13,14,8,7,"(16,)"

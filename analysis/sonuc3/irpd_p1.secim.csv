@@ -1,0 +1,49 @@
+veri,seri,donem,model,olcut_takvimli,olcut_takvimsiz,secilen,ayrinti
+irpd,B vitaminleri,0,MLP,0.19419777222783358,0.17464707374690408,takvimsiz,
+irpd,B vitaminleri,0,LSTM,0.057095884035031,0.03798711424072584,takvimsiz,
+irpd,B vitaminleri,0,SARIMAX,22.13341724734968,18.879499174386115,takvimsiz,"(0, 0, 0)"
+irpd,B vitaminleri,1,MLP,0.2572867480247104,0.24529128309260623,takvimsiz,
+irpd,B vitaminleri,1,LSTM,0.08774590243895848,0.07547112305959065,takvimsiz,
+irpd,B vitaminleri,1,SARIMAX,33.74695920582471,26.09259891519566,takvimsiz,"(1, 0, 2)"
+irpd,B vitaminleri,2,MLP,0.27928113287933787,0.26066790747011287,takvimsiz,
+irpd,B vitaminleri,2,LSTM,0.10746110727389653,0.1033933088183403,takvimsiz,
+irpd,B vitaminleri,2,SARIMAX,39.36090692608773,30.99490033735791,takvimsiz,"(1, 0, 2)"
+irpd,B vitaminleri,3,MLP,0.15004164309345053,0.1259115694851153,takvimsiz,
+irpd,B vitaminleri,3,LSTM,0.02836254984140396,0.026529428859551746,takvimsiz,
+irpd,B vitaminleri,3,SARIMAX,31.512426907731033,21.086301699382716,takvimsiz,"(1, 0, 2)"
+irpd,C vitamini / bağışıklık,0,MLP,0.14430307031051276,0.13551911648872075,takvimsiz,
+irpd,C vitamini / bağışıklık,0,LSTM,0.030907070264220238,0.025377596418062847,takvimsiz,
+irpd,C vitamini / bağışıklık,0,SARIMAX,20.119027002154468,19.47077772317565,takvimsiz,"(1, 0, 1)"
+irpd,C vitamini / bağışıklık,1,MLP,0.2703546080403208,0.24189787378530364,takvimsiz,
+irpd,C vitamini / bağışıklık,1,LSTM,0.10829528917868932,0.0614983340104421,takvimsiz,
+irpd,C vitamini / bağışıklık,1,SARIMAX,30.481662574128727,26.707309637935534,takvimsiz,"(1, 0, 1)"
+irpd,C vitamini / bağışıklık,2,MLP,0.21852175289512016,0.19572603607716071,takvimsiz,
+irpd,C vitamini / bağışıklık,2,LSTM,0.03992317120234171,0.039031057308117546,takvimsiz,
+irpd,C vitamini / bağışıklık,2,SARIMAX,32.87041621326524,29.350016683125155,takvimsiz,"(1, 0, 1)"
+irpd,C vitamini / bağışıklık,3,MLP,0.20553176582502783,0.20132865157308388,takvimsiz,
+irpd,C vitamini / bağışıklık,3,LSTM,0.049258957306543984,0.04686424136161804,takvimsiz,
+irpd,C vitamini / bağışıklık,3,SARIMAX,36.803981188483775,31.09915897676854,takvimsiz,"(1, 1, 1)"
+irpd,Herbal / jamu / bal,0,MLP,0.1428344868149177,0.15742481242125594,takvimli,
+irpd,Herbal / jamu / bal,0,LSTM,0.030027952045202255,0.03164437164862951,takvimli,
+irpd,Herbal / jamu / bal,0,SARIMAX,-49.18732834722273,-40.23922949400696,takvimli,"(0, 0, 0)"
+irpd,Herbal / jamu / bal,1,MLP,0.1404423158083445,0.1539082921147172,takvimli,
+irpd,Herbal / jamu / bal,1,LSTM,0.048011078188816704,0.031708827863136925,takvimsiz,
+irpd,Herbal / jamu / bal,1,SARIMAX,-57.12447626377973,-48.52115274814847,takvimli,"(0, 0, 0)"
+irpd,Herbal / jamu / bal,2,MLP,0.18888605821960688,0.18153393682780714,takvimsiz,
+irpd,Herbal / jamu / bal,2,LSTM,0.0444973868628343,0.0391881118218104,takvimsiz,
+irpd,Herbal / jamu / bal,2,SARIMAX,-60.51098359630973,-46.46338790437968,takvimli,"(0, 1, 1)"
+irpd,Herbal / jamu / bal,3,MLP,0.12056414155922046,0.1291976467938532,takvimli,
+irpd,Herbal / jamu / bal,3,LSTM,0.01801073116560777,0.017895149067044258,takvimsiz,
+irpd,Herbal / jamu / bal,3,SARIMAX,-69.58464709706669,-55.210310738763404,takvimli,"(1, 0, 1)"
+irpd,Multivitamin / tonik,0,MLP,0.12932442807439873,0.11985582318407703,takvimsiz,
+irpd,Multivitamin / tonik,0,LSTM,0.023751548180977505,0.02344659095009168,takvimsiz,
+irpd,Multivitamin / tonik,0,SARIMAX,-112.37819730845857,-87.65681846449158,takvimli,"(0, 0, 0)"
+irpd,Multivitamin / tonik,1,MLP,0.10281694801649992,0.1052477131173998,takvimli,
+irpd,Multivitamin / tonik,1,LSTM,0.014149270330866178,0.0183415940652291,takvimli,
+irpd,Multivitamin / tonik,1,SARIMAX,-124.26177939305686,-102.59183175873852,takvimli,"(0, 0, 0)"
+irpd,Multivitamin / tonik,2,MLP,0.15279848973522933,0.15065093355892784,takvimsiz,
+irpd,Multivitamin / tonik,2,LSTM,0.028835440675417583,0.035630274564027786,takvimli,
+irpd,Multivitamin / tonik,2,SARIMAX,-133.0619310151855,-106.70591694432504,takvimli,"(0, 0, 0)"
+irpd,Multivitamin / tonik,3,MLP,0.13063219414880087,0.13241853252400812,takvimli,
+irpd,Multivitamin / tonik,3,LSTM,0.01720288551102082,0.025097234174609184,takvimli,
+irpd,Multivitamin / tonik,3,SARIMAX,-143.4342845711064,-115.63146267844022,takvimli,"(0, 0, 0)"

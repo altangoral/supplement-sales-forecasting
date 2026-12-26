@@ -1,0 +1,49 @@
+veri,seri,donem,model,olcut_takvimli,olcut_takvimsiz,secilen,ayrinti
+irpd,Toplam takviye,0,MLP,0.08659309748889218,0.08208184125611576,takvimsiz,
+irpd,Toplam takviye,0,LSTM,0.012872074730694294,0.010923671846588453,takvimsiz,
+irpd,Toplam takviye,0,SARIMAX,-135.38303247729155,-130.69982777332686,takvimli,"(0, 0, 1)"
+irpd,Toplam takviye,1,MLP,0.11045491764687987,0.10266964859114454,takvimsiz,
+irpd,Toplam takviye,1,LSTM,0.0197429812202851,0.0170391413072745,takvimsiz,
+irpd,Toplam takviye,1,SARIMAX,-148.46964792405052,-143.67201160166215,takvimli,"(0, 0, 1)"
+irpd,Toplam takviye,2,MLP,0.12254690937804254,0.11485003877702382,takvimsiz,
+irpd,Toplam takviye,2,LSTM,0.015453603739539782,0.017600187410910923,takvimli,
+irpd,Toplam takviye,2,SARIMAX,-162.32023011474047,-160.6671715520179,takvimli,"(1, 0, 1)"
+irpd,Toplam takviye,3,MLP,0.11132519816012365,0.12092628469527997,takvimli,
+irpd,Toplam takviye,3,LSTM,0.01356763206422329,0.014030440089603266,takvimli,
+irpd,Toplam takviye,3,SARIMAX,-181.82945057087235,-179.221313476784,takvimli,"(1, 0, 0)"
+irpd,Beslenme sütleri (yetişkin / hamile),0,MLP,0.3862318393896838,0.34664535347473335,takvimsiz,
+irpd,Beslenme sütleri (yetişkin / hamile),0,LSTM,0.15361825625101724,0.15054440001646677,takvimsiz,
+irpd,Beslenme sütleri (yetişkin / hamile),0,SARIMAX,106.30197707591591,99.98475714103893,takvimsiz,"(0, 0, 0)"
+irpd,Beslenme sütleri (yetişkin / hamile),1,MLP,0.3892777754624633,0.4126033675533498,takvimli,
+irpd,Beslenme sütleri (yetişkin / hamile),1,LSTM,0.20871487259864807,0.22123907506465912,takvimli,
+irpd,Beslenme sütleri (yetişkin / hamile),1,SARIMAX,118.1799044877956,115.77791151621915,takvimsiz,"(0, 1, 1)"
+irpd,Beslenme sütleri (yetişkin / hamile),2,MLP,0.4217773924020499,0.4306556142000182,takvimli,
+irpd,Beslenme sütleri (yetişkin / hamile),2,LSTM,0.2654588520526886,0.27833592891693115,takvimli,
+irpd,Beslenme sütleri (yetişkin / hamile),2,SARIMAX,133.18158931891486,131.01794207026813,takvimsiz,"(0, 1, 1)"
+irpd,Beslenme sütleri (yetişkin / hamile),3,MLP,0.37372382463782505,0.3491889154270048,takvimsiz,
+irpd,Beslenme sütleri (yetişkin / hamile),3,LSTM,0.23282394309838614,0.21884830792744955,takvimsiz,
+irpd,Beslenme sütleri (yetişkin / hamile),3,SARIMAX,132.76647826958788,128.74353719535418,takvimsiz,"(0, 1, 1)"
+irpd,Demir / folat,0,MLP,0.2605912158608362,0.2518219293836603,takvimsiz,
+irpd,Demir / folat,0,LSTM,0.09972863892714183,0.09248387316862743,takvimsiz,
+irpd,Demir / folat,0,SARIMAX,64.0491545476601,61.37677800789399,takvimsiz,"(0, 0, 0)"
+irpd,Demir / folat,1,MLP,0.28571563807520606,0.28965078206880135,takvimli,
+irpd,Demir / folat,1,LSTM,0.14181629319985709,0.1627192199230194,takvimli,
+irpd,Demir / folat,1,SARIMAX,78.74765406198465,81.81948594169798,takvimli,"(0, 0, 0)"
+irpd,Demir / folat,2,MLP,0.274329783271276,0.2976917516085888,takvimli,
+irpd,Demir / folat,2,LSTM,0.11844245841105779,0.14939355850219727,takvimli,
+irpd,Demir / folat,2,SARIMAX,81.36407779325157,84.97453890648025,takvimli,"(0, 0, 0)"
+irpd,Demir / folat,3,MLP,0.1988319023760687,0.2068710220060686,takvimli,
+irpd,Demir / folat,3,LSTM,0.06251452739040057,0.05172478904326757,takvimsiz,
+irpd,Demir / folat,3,SARIMAX,83.6283074494038,88.511798512945,takvimli,"(0, 0, 0)"
+irpd,Kalsiyum / eklem / D,0,MLP,0.2901298691110058,0.26147093402656446,takvimsiz,
+irpd,Kalsiyum / eklem / D,0,LSTM,0.1665559709072113,0.15002265572547913,takvimsiz,
+irpd,Kalsiyum / eklem / D,0,SARIMAX,50.97494699084831,48.2601801856207,takvimsiz,"(2, 1, 2)"
+irpd,Kalsiyum / eklem / D,1,MLP,0.3147308851081952,0.2808960289270489,takvimsiz,
+irpd,Kalsiyum / eklem / D,1,LSTM,0.1951238214969635,0.17976095775763193,takvimsiz,
+irpd,Kalsiyum / eklem / D,1,SARIMAX,65.85472427258443,56.595225271339615,takvimsiz,"(0, 1, 1)"
+irpd,Kalsiyum / eklem / D,2,MLP,0.21751121428332207,0.18947150206070656,takvimsiz,
+irpd,Kalsiyum / eklem / D,2,LSTM,0.06039062390724818,0.05232365926106771,takvimsiz,
+irpd,Kalsiyum / eklem / D,2,SARIMAX,66.46266693483332,57.553214068518265,takvimsiz,"(2, 1, 2)"
+irpd,Kalsiyum / eklem / D,3,MLP,0.17942247349461932,0.17735837745066368,takvimsiz,
+irpd,Kalsiyum / eklem / D,3,LSTM,0.0742630163828532,0.07379808028539021,takvimsiz,
+irpd,Kalsiyum / eklem / D,3,SARIMAX,76.86862080594997,67.81471888757383,takvimsiz,"(0, 1, 1)"
